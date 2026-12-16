@@ -1,2 +1,2 @@
 # Velocio-Releases
-DescriptionOfficial Velocio Client releases and updates.
+Official Velocio Client releases and updates.
